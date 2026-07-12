@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Sandbox/Sandbox.vcxproj" Id="f51fed68-0d42-4e3c-8601-2a144b7d2438" />
+  <Project Path="Powerlift/Powerlift.vcxproj" Id="e790ff00-c325-43ac-a920-3b3903ac0469" />
+</Solution>
